@@ -1,0 +1,94 @@
+@import '../../styles/variables';
+
+.dashboardLayout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.mainContent {
+  margin-left: $sidebar-width;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.pageContent {
+  padding: 40px;
+  flex: 1;
+}
+
+.pageHeader {
+  margin-bottom: 30px;
+
+  h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: $primary-dark;
+  }
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.statCard {
+  background: $white;
+  border-radius: $radius;
+  padding: 28px;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.08);
+}
+
+.statIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+
+  &.pink { background: rgba(223, 24, 255, 0.1); }
+  &.purple { background: rgba(87, 24, 178, 0.1); }
+  &.red { background: rgba(228, 3, 59, 0.1); }
+  &.gold { background: rgba(233, 178, 0, 0.1); }
+}
+
+.statLabel {
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: $text-body;
+  margin-bottom: 10px;
+}
+
+.statValue {
+  font-size: 28px;
+  font-weight: 700;
+  color: $primary-dark;
+}
+
+@media (max-width: 1200px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .mainContent {
+    margin-left: 0;
+  }
+
+  .pageContent {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+} 

@@ -1,0 +1,174 @@
+@import '../../styles/variables';
+
+.loginPage {
+  display: flex;
+  min-height: 100vh;
+  background: $white;
+}
+
+.leftSection {
+  flex: 1;
+  background: $white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+}
+
+.logo {
+  margin-bottom: 60px;
+  align-self: flex-start;
+
+  img {
+    height: 120px;
+    width: auto;
+  }
+}
+
+.illustration {
+  width: 100%;
+  max-width: 420px;
+
+  svg {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.rightSection {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 60px;
+  box-shadow: -4px 0px 20px rgba(0, 0, 0, 0.06);
+
+  h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: $primary-dark;
+    margin-bottom: 8px;
+  }
+
+  p {
+    font-size: 16px;
+    color: $text-body;
+    margin-bottom: 40px;
+  }
+}
+
+.formGroup {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.inputWrap {
+  position: relative;
+
+  input {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid $border;
+    border-radius: $radius;
+    font-size: 14px;
+    color: $primary-dark;
+    transition: border-color 0.2s;
+    background: $white;
+
+    &::placeholder {
+      color: $text-light;
+      font-size: 14px;
+    }
+
+    &:focus {
+      border-color: $primary;
+    }
+  }
+
+  .errorInput {
+    border-color: $danger !important;
+  }
+
+  .showBtn {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    font-weight: 600;
+    color: $primary;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+  }
+}
+
+.errorMsg {
+  font-size: 12px;
+  color: $danger;
+  margin-top: 6px;
+}
+
+.forgotLink {
+  font-size: 12px;
+  font-weight: 600;
+  color: $primary;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 24px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.loginBtn {
+  width: 100%;
+  padding: 16px;
+  background: $primary;
+  color: $white;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: $radius;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background: darken($primary, 8%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 20px rgba(57, 205, 204, 0.4);
+  }
+
+  &:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .leftSection {
+    display: none;
+  }
+
+  .rightSection {
+    width: 100%;
+    padding: 60px 40px;
+    box-shadow: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .rightSection {
+    padding: 40px 24px;
+
+    h2 {
+      font-size: 30px;
+    }
+  }
+}
+

@@ -1,0 +1,416 @@
+@import '../../styles/variables';
+
+.usersLayout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.mainContent {
+  margin-left: $sidebar-width;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.pageContent {
+  padding: 40px;
+  flex: 1;
+}
+
+.pageHeader {
+  margin-bottom: 24px;
+
+  h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: $primary-dark;
+  }
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.statCard {
+  background: $white;
+  border-radius: $radius;
+  padding: 28px;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.08);
+}
+
+.statIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+
+  &.pink { background: rgba(223, 24, 255, 0.1); }
+  &.purple { background: rgba(87, 24, 178, 0.1); }
+  &.red { background: rgba(228, 3, 59, 0.1); }
+  &.gold { background: rgba(233, 178, 0, 0.1); }
+}
+
+.statLabel {
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: $text-body;
+  margin-bottom: 10px;
+}
+
+.statValue {
+  font-size: 28px;
+  font-weight: 700;
+  color: $primary-dark;
+}
+
+.tableCard {
+  background: $white;
+  border-radius: $radius;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+thead tr {
+  border-bottom: 1px solid $border;
+}
+
+thead th {
+  padding: 16px 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: $text-body;
+  text-align: left;
+  white-space: nowrap;
+  position: relative;
+}
+
+.thInner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+
+  &:hover {
+    color: $primary-dark;
+  }
+}
+
+tbody tr {
+  border-bottom: 1px solid $border;
+  transition: background 0.15s;
+
+  &:hover {
+    background: #F9FAFB;
+  }
+}
+
+tbody td {
+  padding: 16px 20px;
+  font-size: 14px;
+  color: $text-body;
+  white-space: nowrap;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 500;
+
+  &.active {
+    background: rgba(57, 205, 98, 0.1);
+    color: #39CD62;
+  }
+
+  &.inactive {
+    background: rgba(84, 95, 125, 0.1);
+    color: $text-body;
+  }
+
+  &.pending {
+    background: rgba(233, 178, 0, 0.1);
+    color: $warning;
+  }
+
+  &.blacklisted {
+    background: rgba(228, 3, 59, 0.1);
+    color: $danger;
+  }
+}
+
+.actionWrap {
+  position: relative;
+}
+
+.actionBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: $text-light;
+
+  &:hover {
+    color: $primary-dark;
+  }
+}
+
+.dropdownMenu {
+  position: absolute;
+  right: 0;
+  top: 28px;
+  background: $white;
+  border-radius: $radius;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+  border: 1px solid $border;
+  min-width: 180px;
+  z-index: 200;
+  overflow: hidden;
+}
+
+.dropdownItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  font-size: 14px;
+  color: $text-body;
+  cursor: pointer;
+  transition: background 0.15s;
+  background: none;
+  width: 100%;
+  text-align: left;
+  border: none;
+
+  &:hover {
+    background: #F9FAFB;
+    color: $primary-dark;
+  }
+}
+
+.filterPopup {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: $white;
+  border-radius: $radius;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+  border: 1px solid $border;
+  padding: 24px;
+  z-index: 300;
+  width: 270px;
+}
+
+.filterGroup {
+  margin-bottom: 16px;
+
+  label {
+    display: block;
+    font-size: 12px;
+    color: $text-body;
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+
+  select,
+  input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid $border;
+    border-radius: $radius;
+    font-size: 13px;
+    color: $primary-dark;
+    background: $white;
+  }
+}
+
+.filterActions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.btnOutline {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid $text-light;
+  border-radius: $radius;
+  background: none;
+  font-size: 13px;
+  color: $text-body;
+  font-weight: 500;
+  cursor: pointer;
+
+  &:hover {
+    border-color: $primary-dark;
+    color: $primary-dark;
+  }
+}
+
+.btnPrimary {
+  flex: 1;
+  padding: 10px;
+  background: $primary;
+  color: $white;
+  border-radius: $radius;
+  font-size: 13px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    background: darken($primary, 8%);
+  }
+}
+
+.paginationWrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-top: 1px solid $border;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pageInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: $text-body;
+}
+
+.perPageSelect {
+  padding: 4px 8px;
+  border: 1px solid $border;
+  border-radius: $radius;
+  font-size: 14px;
+  color: $primary-dark;
+  font-weight: 600;
+  background: #F3F4F9;
+}
+
+.pageBtns {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pageBtn {
+  min-width: 32px;
+  height: 32px;
+  border-radius: $radius;
+  background: #EDF2FF;
+  color: $text-body;
+  font-size: 13px;
+  font-weight: 500;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0 8px;
+  transition: all 0.15s;
+
+  &:hover {
+    background: #D0D9F0;
+    color: $primary-dark;
+  }
+
+  &.active {
+    background: $primary-dark;
+    color: $white;
+  }
+
+  &:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
+
+.pageDots {
+  padding: 0 6px;
+  color: $text-light;
+}
+
+.loadingWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 16px;
+  padding: 80px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid $border;
+  border-top-color: $primary;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loadingText {
+  color: $text-light;
+  font-size: 14px;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 80px 40px;
+  color: $text-light;
+
+  p {
+    font-size: 14px;
+    margin-top: 12px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .mainContent {
+    margin-left: 0;
+  }
+
+  .pageContent {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+} 
