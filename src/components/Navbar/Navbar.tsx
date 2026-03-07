@@ -9,7 +9,7 @@ const Navbar: React.FC<NavbarProps> = ({ onMenuClick }) => {
   const [search, setSearch] = useState('');
 
   const auth = localStorage.getItem('lendsqr_auth');
-  const email = auth ? JSON.parse(auth).email : 'A';
+
 
   return (
     <nav className={styles.navbar}>
