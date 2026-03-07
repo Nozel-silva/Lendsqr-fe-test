@@ -59,3 +59,86 @@ A frontend engineering assessment project replicating the Lendsqr Admin Console 
 
 Clone the repository:
 ```bash
+git clone https://github.com/Nozel-silva/lendsqr-fe-test.git
+```
+
+Navigate into the project:
+```bash
+cd lendsqr-fe-test
+```
+
+Install dependencies:
+```bash
+npm install
+```
+
+Start the development server:
+```bash
+npm start
+```
+
+Open your browser and go to:
+```
+http://localhost:3000
+```
+
+---
+
+## 🔐 Login Credentials
+
+Any valid email format and password of at least 6 characters will work.
+
+Example:
+```
+Email: test@email.com
+Password: 123456
+```
+
+---
+
+## 📂 Project Structure
+```
+src/
+├── assets/          # Logo and images
+├── components/
+│   ├── Navbar/      # Top navigation bar
+│   └── Sidebar/     # Side navigation menu
+├── pages/
+│   ├── Login/       # Login page
+│   ├── Dashboard/   # Dashboard page
+│   ├── Users/       # Users list page
+│   └── UserDetails/ # User details page
+├── styles/
+│   ├── _variables.scss  # Global SCSS variables
+│   └── global.scss      # Global styles
+├── types/
+│   └── index.ts     # TypeScript interfaces
+└── utils/
+    └── mockData.ts  # Mock user data generator
+```
+
+---
+
+## 🌐 Data Approach
+
+The assessment required 500 mock users. MockAPI.io was used as the primary data source but its free plan limits generation to 100 records. To meet the 500 user requirement:
+
+- **100 users** fetched from MockAPI.io via HTTP GET request
+- **400 users** programmatically generated using TypeScript in `mockData.ts`
+- Both combined into a single array of 500 users at runtime
+
+---
+
+## 👨‍💻 Author
+
+**Emmanuel Agafie**
+- GitHub: [@Nozel-silva](https://github.com/Nozel-silva)
+- Email: nuelagafie@gmail.com
+
+---
+
+## 📄 License
+
+This project was built as part of the Lendsqr Frontend Engineering Assessment.
+```
+
