@@ -1,46 +1,61 @@
-# Getting Started with Create React App
+# Lendsqr Admin Console
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A frontend engineering assessment project replicating the Lendsqr Admin Console — built with React, TypeScript, and SCSS.
 
-## Available Scripts
+## 🔗 Live Demo
 
-In the project directory, you can run:
+[https://emmanuel-agafie-lendsqr-fe-test.vercel.app](https://emmanuel-agafie-lendsqr-fe-test.vercel.app)
 
-### `npm start`
+## 📁 Repository
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+[https://github.com/Nozel-silva/lendsqr-fe-test](https://github.com/Nozel-silva/lendsqr-fe-test)
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+---
 
-### `npm test`
+## 📸 Pages
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Login** — Two-column layout with form validation
+- **Dashboard** — Stat cards showing live user metrics
+- **Users** — Paginated table of 500 users with filter and actions
+- **User Details** — Full user profile with tabbed sections
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠 Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+| Technology | Purpose |
+|---|---|
+| React | UI framework |
+| TypeScript | Type safety |
+| SCSS Modules | Component-scoped styling |
+| React Router DOM | Client-side routing |
+| MockAPI.io | Mock REST API |
+| Vercel | Deployment |
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## ✨ Features
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+- ✅ Login with email and password validation
+- ✅ Route protection — redirects to login if not authenticated
+- ✅ 500 mock users — 100 from MockAPI.io + 400 programmatically generated
+- ✅ Filter users by organization, username, email, phone and status
+- ✅ Blacklist and Activate users directly from the table
+- ✅ View full user details including personal info, employment, socials and guarantors
+- ✅ User data persisted in localStorage for caching
+- ✅ Pagination with configurable rows per page
+- ✅ Mobile responsive layout
+- ✅ Logout functionality
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## 🚀 Getting Started
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+### Prerequisites
+- Node.js v16 or higher
+- npm
 
-## Learn More
+### Installation
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+Clone the repository:
+```bash
