@@ -14,22 +14,18 @@ const Navbar: React.FC<NavbarProps> = ({ onMenuClick }) => {
   return (
     <nav className={styles.navbar}>
 
-      {/* Logo */}
       <div className={styles.navLogo}>
         <img src={require('../../assets/logo.png')} alt="lendsqr" />
       </div>
 
-      {/* Main Nav */}
       <div className={styles.navMain}>
 
-        {/* Hamburger for mobile */}
         <button className={styles.hamburger} onClick={onMenuClick}>
           <span />
           <span />
           <span />
         </button>
 
-        {/* Search Bar */}
         <div className={styles.searchBar}>
           <input
             type="text"
@@ -45,7 +41,6 @@ const Navbar: React.FC<NavbarProps> = ({ onMenuClick }) => {
           </button>
         </div>
 
-        {/* Right Side */}
         <div className={styles.navRight}>
 
           <span className={styles.docsLink}>Docs</span>

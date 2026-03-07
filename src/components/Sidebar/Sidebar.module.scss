@@ -1,11 +1,11 @@
 @import '../../styles/variables';
 
 .sidebar {
-  width: $sidebar-width;
+  width: 283px;
   background: #FBFBFB;
   height: calc(100vh - 80px);
-  top: 80px;
   position: fixed;
+  top: 80px;
   left: 0;
   box-shadow: 3px 0 20px rgba(0, 0, 0, 0.04);
   overflow-y: auto;
@@ -19,20 +19,15 @@
   }
 }
 
-
 .orgSwitcher {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 8px 30px 20px;
-  color: $primary-dark;
+  padding: 24px 30px 20px;
+  color: #213F7D;
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
-
-  svg {
-    color: $primary;
-  }
 }
 
 .sectionTitle {
@@ -40,7 +35,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: $text-light;
+  color: #8B9AB7;
   padding: 18px 30px 8px;
 }
 
@@ -49,24 +44,23 @@
   align-items: center;
   gap: 12px;
   padding: 14px 30px;
-  color: $text-body;
+  color: #545F7D;
   font-size: 14px;
   font-weight: 400;
   cursor: pointer;
   transition: all 0.2s;
   border-left: 3px solid transparent;
-  text-decoration: none;
 
   &:hover {
     background: rgba(57, 205, 204, 0.06);
-    color: $primary-dark;
+    color: #213F7D;
   }
 
   &.active {
     background: rgba(57, 205, 204, 0.08);
-    color: $primary-dark;
+    color: #213F7D;
     font-weight: 500;
-    border-left-color: $primary;
+    border-left-color: #39CDCC;
   }
 
   svg {
@@ -78,7 +72,7 @@
 
 .divider {
   height: 1px;
-  background: $border;
+  background: #D0D5DD;
   margin: 8px 30px;
 }
 
@@ -87,7 +81,7 @@
   align-items: center;
   gap: 12px;
   padding: 14px 30px;
-  color: $text-body;
+  color: #545F7D;
   font-size: 14px;
   cursor: pointer;
   margin-top: auto;
@@ -95,16 +89,18 @@
   text-align: left;
   background: none;
   border: none;
-  font-family: $font;
+  font-family: 'Work Sans', sans-serif;
 
   &:hover {
-    color: $danger;
+    color: #E4033B;
   }
 }
 
 @media (max-width: 900px) {
   .sidebar {
     transform: translateX(-100%);
+    top: 80px;
+    height: calc(100vh - 80px);
 
     &.open {
       transform: translateX(0);
