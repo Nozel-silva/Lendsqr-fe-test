@@ -3,9 +3,9 @@
 .sidebar {
   width: $sidebar-width;
   background: #FBFBFB;
-  height: 100vh;
+  height: calc(100vh - $navbar-height);
   position: fixed;
-  top: 0;
+  top: $navbar-height;
   left: 0;
   box-shadow: 3px 0 20px rgba(0, 0, 0, 0.04);
   overflow-y: auto;
@@ -19,14 +19,6 @@
   }
 }
 
-.logo {
-  padding: 40px 30px 30px;
-
-  img {
-    height: 120px;
-    width: auto;
-  }
-}
 
 .orgSwitcher {
   display: flex;
