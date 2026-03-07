@@ -8,7 +8,7 @@ interface NavbarProps {
 const Navbar: React.FC<NavbarProps> = ({ onMenuClick }) => {
   const [search, setSearch] = useState('');
 
-  const auth = localStorage.getItem('lendsqr_auth');
+  
 
 
   return (
